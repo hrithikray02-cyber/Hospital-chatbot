@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | KottiCare Hospital</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: #f8fbfd;
+      color: #333;
+    }
+
+    header {
+      background: #0077b6;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    nav {
+      margin-top: 0.5rem;
+    }
+
+    nav a {
+      margin: 0 1rem;
+      color: white;
+      font-weight: 500;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    main {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      padding: 3rem;
+      gap: 2rem;
+    }
+
+    .intro-text {
+      max-width: 500px;
+    }
+
+    .intro-text h2 {
+      color: #0077b6;
+      margin-bottom: 1rem;
+    }
+
+    .intro-text p {
+      line-height: 1.6;
+    }
+
+    .hospital-img img {
+      width: 420px;
+      border-radius: 12px;
+      box-shadow: 0px 6px 18px rgba(0,0,0,0.2);
+    }
+
+    footer {
+      text-align: center;
+      background: #0077b6;
+      color: white;
+      padding: 0.8rem;
+    }
+  </style>
+</head>
+<body>
+    <script>
+  window.watsonAssistantChatOptions = {
+    integrationID: "3b50e4fd-de59-4689-bedc-7009babcb299", // The ID of this integration.
+    region: "au-syd", // The region your integration is hosted in.
+    serviceInstanceID: "8ff11661-5eba-422e-a431-99a08f2c2080", // The ID of your service instance.
+    onLoad: async (instance) => { await instance.render(); }
+  };
+  setTimeout(function(){
+    const t=document.createElement('script');
+    t.src="https://web-chat.global.assistant.watson.appdomain.cloud/versions/" + (window.watsonAssistantChatOptions.clientVersion || 'latest') + "/WatsonAssistantChatEntry.js";
+    document.head.appendChild(t);
+  });
+    </script>
+  <header>
+    <h1>KottiCare Hospital</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="register.html">Register</a>
+      <a href="about.html">About</a>
+      <a href="sentiment.html">Sentiment Analysis</a>
+      <a href="tts.html">Text to Speech</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="intro-text">
+      <h2>Welcome to KottiCare Hospital</h2>
+      <p>
+        At KottiCare Hospital, we are committed to delivering world-class healthcare with compassion
+        and expertise. Our state-of-the-art facilities and highly experienced doctors ensure that
+        every patient receives personalized treatment and care.
+      </p>
+      <p>
+        Explore our services, connect with specialists, and experience healthcare that truly cares
+        about your well-being.
+      </p>
+    </div>
+
+    <div class="hospital-img">
+      <img src="C:\Users\Joash\OneDrive\Desktop\rithik\ChatGPT Image Sep 30, 2025, 05_00_56 PM.jpg" alt="Hospital">
+    </div>
+    
+  </main>
+
+  <footer>
+    &copy; 2025 KottiCare Hospital. All Rights Reserved.
+  </footer>
+</body>
+</html>
